@@ -10,3 +10,4 @@ La estructura es simple
 - [[Proyectos|2.-proyectos]]
 - [[Sistema Único para Planificar|3.-sup]] :smiley_cat: 
 - [[Recursos para planificar|4.-recursos-para-planificar]]
+- [[Notas|5.-notas]]
