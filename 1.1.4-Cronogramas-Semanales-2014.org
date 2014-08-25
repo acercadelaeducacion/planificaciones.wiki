@@ -1,7 +1,6 @@
 ** Semana 25 de Agosto
 
 | Fecha       | P. del Lenguaje | Matemáticas                              | C. de Mundo                        |
-|             |                 | <18>                                     |                                    |
 | 25/8 - 29/8 | Amarillo        | +Medidas de longitud+ Org. Rectangulares | Cambios y permanencias en el cielo |
 
 - Matemática:No pudimos avanzar con Organizaciones rectangulares, lo seguimos esta semana y si podemos empezamos Medidas de Longitud
