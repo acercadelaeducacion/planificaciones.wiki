@@ -88,8 +88,8 @@ Mas: [[http://www.educ.ar/sitios/educar/recursos/ver?id=40413][las guerras de la
 | Hora          | Lunes                       | Martes                                          | Miércoles           | Jueves                                                | Viernes                                   |
 | 13:00 - 13:40 | Tecnología                  | Educ. Física                                    | "Contar de A"       | Taller de Escritura                                   | Inglés                                    |
 | 13:40 - 14:20 | Educ. Física                | Taller de escritura, continuación               | "Contar de A"       | Taller de Escritura                                   | Dobles y mitades                          |
-| 14:30 - 15:10 | Plástica                    | Semáforo con la Evaluación <br /> de matemática | Inglés              | C. de Mundo                                           | Biblioteca <br /> Proyecto Cuento con voz |
-| 15:10 - 15:50 | Qué hicimos en el receso    | Semáforo con la Evaluación <br /> de matemática | Inglés              | C. de Mundo                                           | Biblioteca del aula                       |
+| 14:30 - 15:10 | Plástica                    | Semáforo con la Evaluación  de matemática | Inglés              | C. de Mundo                                           | Biblioteca   Proyecto Cuento con voz |
+| 15:10 - 15:50 | Qué hicimos en el receso    | Semáforo con la Evaluación  de matemática  | Inglés              | C. de Mundo                                           | Biblioteca del aula                       |
 | 16:00 - 16:40 | Qué hicimos en el receso    | Taller de lectura "Rojo"                        | Taller de Escritura | [Laberintos lógicos Bomberbot](http://bomberbot.com/) | C. de Mundo                               |
 | 16:40 - 17:00 | Cómo vamos a trabajar ahora | Taller de lectura "Rojo"                        | Taller de Escritura | Música                                                | C. de Mundo                               |
 
