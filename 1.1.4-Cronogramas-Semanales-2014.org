@@ -7,14 +7,14 @@
 
 - P. Del Lenguaje: Lectura Individual -  Revisiones atentas a dudas ortográficas - Contar a otros
 
-| Hora          | Lunes             | Martes                       | Miércoles           | Jueves                                                  | Viernes                            |
-|---------------+-------------------+------------------------------+---------------------+---------------------------------------------------------+------------------------------------|
-| 13:00 - 13:40 | Tecnología        | Educ. Física                 | Org. Rectangualares | Taller de Escritura: Instrucciones a partir de un video | Inglés                             |
-| 13:40 - 14:20 | Educ. Física      | C. de Mundo                  | Org. Rectangualres  | Taller de Escritura: Instrucciones a partir de un video | Resolución de Problemas            |
-| 14:30 - 15:10 | Plástica          | Org. Rectangulares           | Inglés              | C. de Mundo                                             | Biblioteca Proyecto Cuento con voz |
-| 15:10 - 15:50 | Repaso Tarea      | Org. Rectangualres           | Inglés              | C. de Mundo                                             | Lectura de recomendaciones         |
-| 16:00 - 16:40 | Lectura           | Taller de lectura "Amarillo" | Taller de Lectura   | [[http://bomberbot.com][Laberintos Lógicos]]                                      | Taller de Lectura "Verdes"         |
-| 16:40 - 17:00 | Plan de Lectura I | Taller de lectura "Amarillo" | Taller de Lectura   | Música                                                  | Taller de Lectura "Verdes"         |
+| Hora | Lunes             | Martes                       | Miércoles           | Jueves                                                  | Viernes                            |
+|------+-------------------+------------------------------+---------------------+---------------------------------------------------------+------------------------------------|
+|    1 | Tecnología        | Educ. Física                 | Org. Rectangualares | Taller de Escritura: Instrucciones a partir de un video | Inglés                             |
+|    2 | Educ. Física      | C. de Mundo                  | Org. Rectangualres  | Taller de Escritura: Instrucciones a partir de un video | Resolución de Problemas            |
+|    3 | Plástica          | Org. Rectangulares           | Inglés              | C. de Mundo                                             | Biblioteca Proyecto Cuento con voz |
+|    4 | Repaso Tarea      | Org. Rectangualres           | Inglés              | C. de Mundo                                             | Lectura de recomendaciones         |
+|    5 | Lectura           | Taller de lectura "Amarillo" | Taller de Lectura   | [[http://bomberbot.com][Laberintos Lógicos]]                                      | Taller de Lectura "Verdes"         |
+|    6 | Plan de Lectura I | Taller de lectura "Amarillo" | Taller de Lectura   | Música                                                  | Taller de Lectura "Verdes"         |
 
 Plan de lectura I: Reconocer las partes del cuento.
 
