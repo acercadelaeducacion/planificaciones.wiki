@@ -1,4 +1,4 @@
-** Semana 25 de Agosto
+** Semana 25 de Agosto General
 
 | Fecha       | P. del Lenguaje | Matemáticas                              | C. de Mundo                        |
 | 25/8 - 29/8 | Amarillo        | +Medidas de longitud+ Org. Rectangulares | Cambios y permanencias en el cielo |
@@ -6,6 +6,8 @@
 - Matemática:No pudimos avanzar con Organizaciones rectangulares, lo seguimos esta semana y si podemos empezamos Medidas de Longitud
 
 - P. Del Lenguaje: Lectura Individual -  Revisiones atentas a dudas ortográficas - Contar a otros
+
+*** Semana 25 de Agosto - DxD - 
 
 | Hora | Lunes             | Martes                       | Miércoles           | Jueves                                                  | Viernes                            |
 |------+-------------------+------------------------------+---------------------+---------------------------------------------------------+------------------------------------|
