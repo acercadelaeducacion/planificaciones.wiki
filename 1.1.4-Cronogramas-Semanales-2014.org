@@ -9,6 +9,8 @@
 
 #+ATTR_ODT: :rel-width 90
 | Hora          | Lunes             | Martes                       | Miércoles           | Jueves                                                  | Viernes                                   |
+|---------------+-------------------+------------------------------+---------------------+---------------------------------------------------------+-------------------------------------------|
+| /             | <                 | <                            | <                   | <                                                       | <                                         |
 | 13:00 - 13:40 | Tecnología        | Educ. Física                 | Org. Rectangualares | Taller de Escritura: Instrucciones a partir de un video | Inglés                                    |
 | 13:40 - 14:20 | Educ. Física      | C. de Mundo                  | Org. Rectangualres  | Taller de Escritura: Instrucciones a partir de un video | Resolución de Problemas                   |
 | 14:30 - 15:10 | Plástica          | Org. Rectangulares           | Inglés              | C. de Mundo                                             | Biblioteca <br /> Proyecto Cuento con voz |
