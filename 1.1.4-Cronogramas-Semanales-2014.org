@@ -1,8 +1,7 @@
 ** Semana 1 de Septiembre
 
-|Semana     | P. Lenguaje | Matemáticas |C. de mundo  |
-|:----------|:-----------:|:-----------:|:-----------:|
-|1/9 -  5/9 | Amarillo-verde |Tabla Pitagórica |Los fenómenos del cielo |
+| Semana     | P. Lenguaje    | Matemáticas      | C. de mundo             |
+| 1/9 -  5/9 | Amarillo - verde | Tabla Pitagórica | Los fenómenos del cielo |
 
 ** Semana 25 de Agosto General
 
