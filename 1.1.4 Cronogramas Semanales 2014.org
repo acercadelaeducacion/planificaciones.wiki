@@ -1,10 +1,19 @@
+** Semana 15 de Septiembre
+La semana pasada quedaron muchas cosas pendientes, el feriado y el acto retrasaron la planificación, sumado a que el viernes vinieron muy pocos chicxs.
+
+| Semana     | P. Lenguaje    | Matemáticas      | C. de mundo             |
+|15/9 -  19/9 | Negro - Evaluación |tabla pitagórica - Evaluación - Numeración 1000  |Los fenómenos del cielo             |
+
+- Jueves viene banda
+- Viernes Talentos
+- [[https://github.com/acercadelaeducacion/planificaciones/blob/master/Matem%25C3%25A1tica/TablaPitagorica.md][Tabla Pitagórica]]
 ** Semana 8 de Septiembre
 | Semana     | P. Lenguaje    | Matemáticas      | C. de mundo             |
 |8/9 -  12/9| Negro - Evaluación |tabla pitagórica - Evaluación - Numeración 1000  |Los fenómenos del cielo             |
 
 - Jueves feriado.
 - Continúo con organizaciones rectangualares.
-- Terminamos Sucedió en colores.
+- +Terminamos Sucedió en colores.+
 
 ** Semana 1 de Septiembre
 
