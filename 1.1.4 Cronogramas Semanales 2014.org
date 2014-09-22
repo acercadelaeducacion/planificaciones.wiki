@@ -4,6 +4,9 @@ La semana pasada quedaron muchas cosas pendientes, otra vez, banda y show de tal
 | Semana     | P. Lenguaje    | Matemáticas      | C. de mundo             |
 |15/9 -  19/9 | Negro - Evaluación |tabla pitagórica - Evaluación - Numeración 1000  |Los fenómenos del cielo             |
 
+- Rubricas de Evaluaciòn:
+  Para el maestro: [[https://cdn.rawgit.com/acercadelaeducacion/planificaciones/master/recursos/RubricaDeLectruraII.html][Rúbrica de Lectura II]]
+  Para los estudiantes: [[https://cdn.rawgit.com/acercadelaeducacion/planificaciones/master/recursos/RubricaDeLecturaIII.html][Rúbrica de Lectura III]]
 
 ** Semana 15 de Septiembre
 La semana pasada quedaron muchas cosas pendientes, el feriado y el acto retrasaron la planificación, sumado a que el viernes vinieron muy pocos chicxs.
