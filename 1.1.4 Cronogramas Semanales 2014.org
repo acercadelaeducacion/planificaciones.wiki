@@ -1,8 +1,15 @@
+** Semana 22 de Septiembre
+La semana pasada quedaron muchas cosas pendientes, otra vez, banda y show de talentos retrasaron la planificación.
+
+| Semana     | P. Lenguaje    | Matemáticas      | C. de mundo             |
+|15/9 -  19/9 | Negro - Evaluación |tabla pitagórica - Evaluación - Numeración 1000  |Los fenómenos del cielo             |
+
+
 ** Semana 15 de Septiembre
 La semana pasada quedaron muchas cosas pendientes, el feriado y el acto retrasaron la planificación, sumado a que el viernes vinieron muy pocos chicxs.
 
 | Semana     | P. Lenguaje    | Matemáticas      | C. de mundo             |
-|15/9 -  19/9 | Negro - Evaluación |tabla pitagórica - Evaluación - Numeración 1000  |Los fenómenos del cielo             |
+|15/9 -  19/9 | +Negro - Evaluación+ Verde |tabla pitagórica - Evaluación - Numeración 1000  |Los fenómenos del cielo             |
 
 - Jueves viene banda
 - Viernes Talentos
