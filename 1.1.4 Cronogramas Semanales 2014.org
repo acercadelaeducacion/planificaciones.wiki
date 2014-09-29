@@ -41,6 +41,8 @@ Carmen se sacó un 3 y un 4. Su sapo ¿va a llegar más lejos que el de Julieta?
 **** Juego de cartas:
 Este juego lo va a desarrollar la residente
 
+**** Repaso de numeración
+A partir de los problemas que trajo Khan Academy vamos a repasar algunos conceptos del valor posicional
 *** Prácticas del Lenguaje:
 Durante esta semana se harán dos cosas:
 - Lectura de las reseñas a otros grados
