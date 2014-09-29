@@ -13,6 +13,41 @@ Esta semana empieza a dar clase la residente
   | 5    | Alvar - Mat   | Alvar - P. L. | Alvar - P. L. | Alvar - Mat     | Mariana - C. M. |
   | 6    | Alvar - Mat   | Alvar - P. L. | Alvar - P. L. |                 | Mariana - C. M. |
 
+*** Matemática
+**** El juego de los saltos del sapo:
+
+En este juego, participan dos o más jugadores, necesitan 2 dados, fichas de distintos colores para cada jugador y un tablero como el siguiente:
+
+  | Sapos -> |  1 |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 |
+  |       10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
+  |       20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
+  |       30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 |
+  |       40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 |
+  |       50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 |
+  |       60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 |
+  |       70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 |
+  |       80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 |
+  |       90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 
+
+Uno de los dados indica cuántos saltos va a dar el sapo, y el otro, el tamaño de cada salto. Por ejemplo, si un jugador saca 3 y 2, puede elegir entre dar 3 saltos de 2 en 2 o 2 saltos de 3 en 3.
+
+Preguntas par después del juego:
+- Julieta se sacó un 2 y un 5, y decidió que su sapo va a dar 5 saltos de 2 espacios cada uno. ¿A qué número va a llegar?
+Carmen se sacó un 3 y un 4. Su sapo ¿va a llegar más lejos que el de Julieta?
+- Patricio tiró por primera vez y llegó al 12. ¿Qué números podrán haberle salido en los dados? ¿Hay una sola posibilidad?
+- Jonathan se sacó un 2 y un 5, pero decidió que su sapo va a dar 2 saltos de 5 espacios cada uno.¿Llegará más lejos que Julieta? ¿Por qué?¿Cuál es el número más grande al que se puede llegar con el primer tiro? ¿Hay otra posibilidad?
+- Gonzalo estaba parado en el 73, y en este tiro, se sacó dos 6. ¿Llega al final de la grilla? ¿Cómo lo supiste?  
+
+**** Juego de cartas:
+Este juego lo va a desarrollar la residente
+
+*** Prácticas del Lenguaje:
+Durante esta semana se harán dos cosas:
+- Lectura de las reseñas a otros grados
+- Selección de libro a leer
+  - En una página web podrán ver las tapas y contratapas de una serie de libros, luego tendrán que decidir en una encuesta cual de esos libros vamos a leer.
+
+
 ** Semana 22 de Septiembre
 La semana pasada quedaron muchas cosas pendientes, otra vez, banda y show de talentos retrasaron la planificación.
 
