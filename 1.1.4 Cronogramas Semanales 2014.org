@@ -1,3 +1,19 @@
+** Semana 29 de Septiembre
+Esta semana empieza a dar clase la residente
+| Semana      | P. Lenguaje                                                              | Matemáticas              | C. de mundo                       |
+| 29/9 - 3/10 | +El último Mago o Bilembambudín+ Van a elegir de una selección de textos | La cuenta de multiplicar | Pueblos Originarios PreColombinos |
+
+- Distribución de horas con la residente:
+  | Hora | Lunes         | Martes        | Miércoles     | Jueves          | Viernes         |
+  |------+---------------+---------------+---------------+-----------------+-----------------|
+  | <c>  | <c>           | <c>           | <c>           | <c>             | <c>             |
+  | 1    |               |               | Alvar - Mat   | Mariana - Mat   |                 |
+  | 2    |               | Alvar - C. M. | Alvar - Mat   | Mariana - Mat   | Alvar - C. M.   |
+  | 3    |               | Mariana - Mat |               | Mariana - C. M. | Alvar - P. L.   |
+  | 4    | Alvar - Tarea | Mariana - Mat |               | Mariana - C. M. | Alvar - P. L.   |
+  | 5    | Alvar - Mat   | Alvar - P. L. | Alvar - P. L. | Alvar - Mat     | Mariana - C. M. |
+  | 6    | Alvar - Mat   | Alvar - P. L. | Alvar - P. L. |                 | Mariana - C. M. |
+
 ** Semana 22 de Septiembre
 La semana pasada quedaron muchas cosas pendientes, otra vez, banda y show de talentos retrasaron la planificación.
 
